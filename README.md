@@ -4,10 +4,10 @@ OpenAI-compatible and agent-tool examples for routing text, coding, and reasonin
 
 ## EvoLink Quick Start
 
-- Model catalog: [EvoLink text models](https://evolink.ai/models?utm_source=github&utm_medium=readme&utm_campaign=evolink-model-router-examples)
-- API key: [create an EvoLink API key](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=evolink-model-router-examples)
-- OpenClaw model list: [openclaw-models-list](https://github.com/EvoLinkAI/openclaw-models-list)
-- Claude Fable evidence: [awesome-claude-fable-5](https://github.com/EvoLinkAI/awesome-claude-fable-5)
+- [Browse EvoLink text models](https://evolink.ai/models?utm_source=github&utm_medium=readme&utm_campaign=evolink-model-router-examples)
+- [Get your EvoLink API key](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=evolink-model-router-examples)
+- [Open the OpenClaw model list](https://github.com/EvoLinkAI/openclaw-models-list)
+- [Browse Claude Fable 5 evidence](https://github.com/EvoLinkAI/awesome-claude-fable-5)
 
 ```bash
 export EVOLINK_API_KEY="your_key_here"
