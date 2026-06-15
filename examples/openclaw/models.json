@@ -1,0 +1,27 @@
+{
+  "models": {
+    "providers": {
+      "evolink-openai": {
+        "api": "openai-completions",
+        "baseUrl": "https://direct.evolink.ai/v1",
+        "apiKey": "YOUR_EVOLINK_API_KEY",
+        "models": [
+          { "id": "gpt-5.4", "name": "GPT-5.4" },
+          { "id": "gpt-5.2", "name": "GPT-5.2" },
+          { "id": "gpt-5.1", "name": "GPT-5.1" },
+          { "id": "doubao-seed-2.0-pro", "name": "Doubao Seed 2.0 Pro" },
+          { "id": "kimi-k2-thinking", "name": "Kimi K2 Thinking" }
+        ]
+      },
+      "evolink-anthropic": {
+        "api": "anthropic-messages",
+        "baseUrl": "https://direct.evolink.ai",
+        "apiKey": "YOUR_EVOLINK_API_KEY",
+        "models": [
+          { "id": "claude-fable-5", "name": "Claude Fable 5" },
+          { "id": "claude-sonnet-4-6", "name": "Claude Sonnet 4.6" }
+        ]
+      }
+    }
+  }
+}
